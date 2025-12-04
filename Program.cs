@@ -9,4 +9,9 @@ User user= new User()
     Name = "Ade", 
 };
 
+User user1= new User()
+{
+    Name = "Ade2", 
+};
+
 Console.WriteLine($"{user.Id}\t{user.Name}\t{user.IsDeleted}\t{user.DateCreated}");
