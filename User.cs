@@ -10,6 +10,7 @@ namespace asd
         public Guid Id{ get; set; } = Guid.NewGuid();
         public string Name{ get; set; }
         public bool IsDeleted{ get; set; } 
+          public bool IsActive{ get; set; } 
         public DateTime DateCreated{ get; set; } = DateTime.Now;
     }
 }
